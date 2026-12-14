@@ -2,6 +2,10 @@
 
 Mosaic is a responsive, installable image-puzzle game for desktop and mobile. Choose an artwork from the built-in gallery or upload your own JPG, PNG, or WebP photo, then put the picture back together.
 
+## Live demo
+
+Play Mosaic here: [https://puzzle-xi-five.vercel.app/](https://puzzle-xi-five.vercel.app/)
+
 ## About the game
 
 - **Sliding Puzzle:** Move tiles into the empty space to restore the image. Use the arrow keys on a keyboard or tap adjacent tiles on a phone.
