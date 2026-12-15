@@ -1,10 +1,11 @@
 
-const CACHE_NAME = "mosaic-puzzle-v1";
+const CACHE_NAME = "mosaic-puzzle-v2";
 
 const APP_FILES = [
   "/",
   "/index.html",
   "/manifest.json",
+  "/offline.html",
   "/icons/icon-192.png",
   "/icons/icon-512.png"
 ];
@@ -51,7 +52,7 @@ self.addEventListener("fetch", event => {
         if (cached) return cached;
 
         if (event.request.mode === "navigate") {
-          return caches.match("/index.html");
+          return (await caches.match("/offline.html")) || caches.match("/index.html");
         }
 
         return new Response("Offline", {

@@ -1,9 +1,9 @@
 
 {
   "id": "/",
-  "name": "Mosaic Puzzle Game",
+  "name": "Mosaic Puzzle",
   "short_name": "Mosaic",
-  "description": "Play beautiful sliding and image swap puzzles.",
+  "description": "A calm, colorful sliding and image-swap puzzle for every screen.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -1,33 +1,20 @@
-# Mosaic Puzzle Game
+# Mosaic Puzzle
 
-Mosaic is a responsive, installable image-puzzle game for desktop and mobile. Choose an artwork from the built-in gallery or upload your own JPG, PNG, or WebP photo, then put the picture back together.
-
-## Live demo
-
-Play Mosaic here: [https://puzzle-xi-five.vercel.app/](https://puzzle-xi-five.vercel.app/)
-
-## About the game
-
-- **Sliding Puzzle:** Move tiles into the empty space to restore the image. Use the arrow keys on a keyboard or tap adjacent tiles on a phone.
-- **Swap / Drag:** Drag tiles into place, or click/tap two tiles to swap them.
-- **Choose a challenge:** Play on Easy (3×3), Medium (4×4), or Hard (5×5) grids.
-- **Track your game:** See your move count and elapsed time, and shuffle the board to start a new round.
-- **Use helpful options:** Preview the reference image, toggle position hints and tile numbers, and turn sound effects on or off.
-- **Play your way:** The layout supports touchscreens and desktop browsers, and the app can be installed on supported phones as a Progressive Web App (PWA).
-
-## How to deploy and install
-
-Vercel is recommended for hosting this static app.
-
-1. Put the project files together in one folder, keeping `index.html`, `manifest.json`, and `sw.js` at the project root and the icons in the `icons` folder.
-2. Make sure the app icons are available at `icons/icon-192.png` (192×192) and `icons/icon-512.png` (512×512). These icon files are included in this repository.
-3. Upload the project to a GitHub repository.
-4. In Vercel, choose **Add New → Project** and import the GitHub repository.
-5. Deploy the site over HTTPS. This is a static site, so no build command is needed; serve the project root as the output directory.
-6. Open the deployed HTTPS URL on your phone and install it:
-   - **Android:** Open the URL in Chrome, tap the menu, then choose **Install app** (or **Add to Home screen**, depending on the device).
-   - **iPhone:** Open the URL in Safari, tap **Share**, then choose **Add to Home Screen**.
+A responsive sliding and image-swap puzzle. Choose from six generated artworks or upload a JPG, PNG, or WebP photo. Play on 3×3, 4×4, or 5×5 boards.
 
 ## Run locally
 
-Open `index.html` in a browser to try the game locally. For service-worker and PWA behavior, serve the project through a local web server or HTTPS; browsers do not enable these features for every `file://` page.
+There is no build step or package installation. Open `index.html` in a browser to play. To test the install prompt and service worker, serve the folder from `localhost` (service workers are disabled for `file://` pages), or deploy it to an HTTPS host.
+
+## Deploy to Vercel
+
+1. Import this folder's Git repository in Vercel.
+2. Use the project root as the output directory. No build command is required.
+3. Deploy. The site is a static application and Vercel provides HTTPS automatically.
+
+## Install
+
+- **Android / desktop Chromium:** Open the deployed site and use the browser's Install option. Where the browser exposes the install prompt, Mosaic also shows an Install button.
+- **iPhone / iPad:** Open the site in Safari, tap **Share**, then **Add to Home Screen**.
+
+The manifest and supplied 192×192 and 512×512 icons are in the project root and `icons/`. The service worker caches the app shell and displays `offline.html` when navigation cannot reach the network. Styling and the Inter font currently load from Tailwind CDN and Google Fonts, so the full game is **not guaranteed to work offline**.
