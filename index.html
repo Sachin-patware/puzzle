@@ -222,6 +222,11 @@ button {
     .site-nav a{padding:9px 12px;border-radius:10px;color:#475569;text-decoration:none;font-size:14px;font-weight:650}.site-nav a:hover{background:#eef2ff;color:#4338ca}.site-nav .brand-link{padding-left:0;color:#312e81;font-size:18px;font-weight:800;letter-spacing:-.04em}
     .home-page{max-width:1120px;margin:0 auto;padding:28px 24px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding:50px 0}.hero h1{font-size:16px;color:#4f46e5;font-weight:750;margin:0}.hero h2{font-size:clamp(36px,5vw,60px);line-height:1.06;letter-spacing:-.05em;color:#172033;margin:10px 0}.hero-copy>p{max-width:470px;color:#64748b;font-size:16px;line-height:1.65;margin:12px 0 22px}.hero-cta{display:inline-flex;align-items:center;padding:13px 20px;border-radius:13px;background:#4f46e5;color:white;text-decoration:none;font-weight:750}.hero-art{padding:16px;border-radius:24px;background:#eef2ff;box-shadow:0 16px 40px #312e8118}.hero-art img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:5px solid white;border-radius:18px}.feature-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 42px}.feature-list span{text-align:center;padding:15px 10px;border:1px solid #e2e8f0;border-radius:14px;background:white;color:#475569;font-size:14px;font-weight:650}.site-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #e2e8f0;padding:18px 0;color:#94a3b8;font-size:13px}.site-footer strong{color:#312e81}.back-home{display:inline-flex;margin:0 0 8px;padding:6px 8px;color:#4f46e5;text-decoration:none;font-size:13px;font-weight:700}.home-page[hidden],#game-page[hidden]{display:none}
     #game-page{width:100%;min-width:0;box-sizing:border-box}.game-board-column{width:100%;min-width:0}.game-board-card{width:100%;min-width:0}#puzzle-board{width:100%;max-width:none;aspect-ratio:1/1;box-sizing:border-box}
+    #game-page.settings-mode>.game-layout{display:flex;justify-content:center}#game-page.settings-mode .game-board-column{display:none}#game-page.settings-mode .game-settings-column{width:min(100%,720px)}
+    #active-game-screen[hidden]{display:none}#active-game-screen{position:fixed;inset:0;z-index:45;width:100%;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;background:#f8fafc;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box}body.is-playing{overflow:hidden!important;overscroll-behavior:none;touch-action:manipulation}
+    #active-topbar{flex:0 0 auto;padding:4px 12px}#active-topbar header{margin:0!important;flex-wrap:nowrap!important;gap:8px!important;min-height:42px}#active-topbar header>div:first-of-type{min-width:0;gap:8px!important}#active-topbar header>div:first-of-type>div:first-child{width:32px!important;height:32px!important;border-radius:10px!important}#active-topbar header h1{font-size:15px!important;white-space:nowrap}#active-topbar header p{display:none}#active-topbar .back-home{flex:0 0 auto;margin:0;padding:8px 10px;background:white;border:1px solid #e2e8f0;border-radius:11px}
+    #active-board-host{flex:1;min-height:0;display:flex;overflow:hidden}#active-game-screen .game-board-card{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;gap:0;padding:4px 8px 8px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}#active-game-screen .game-stats-row{flex:0 0 auto;margin:0 0 4px!important;padding:0 2px!important}#active-game-screen .game-board-frame{flex:1;min-width:0;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;container-type:size;overflow:hidden;border-radius:0!important;box-shadow:none!important;background:transparent!important}#active-game-screen #puzzle-board{width:min(100cqw,100cqh)!important;height:auto!important;max-width:100cqw;max-height:100cqh;flex:none;aspect-ratio:1/1}#active-game-screen .game-assist-controls{flex:0 0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:7px 0 0!important;padding:0 2px}.game-assist-controls>div{display:contents}.game-assist-controls button{width:100%;min-width:0;justify-content:center;padding:6px 3px!important;font-size:11px!important;white-space:nowrap}.game-assist-controls #mode-tip{display:none}
+    @media(min-width:701px){#active-board-host{width:min(100%,960px);margin:0 auto}#active-game-screen #puzzle-board{width:min(100cqw,100cqh,760px)!important;max-width:min(100cqw,760px);max-height:min(100cqh,760px)}}
     @media(max-width:700px){.site-nav{padding:12px 16px}.site-nav a{padding:8px 10px;font-size:13px}.home-page{padding:10px 18px 20px}.hero{grid-template-columns:1fr;gap:20px;padding:24px 0 26px}.hero h2{font-size:clamp(36px,10vw,48px)}.hero-copy>p{font-size:15px}.hero-art{max-width:420px;width:100%;margin:auto;padding:12px}.feature-list{gap:8px;margin:14px 0 30px}.feature-list span{padding:12px 7px;font-size:12px}.site-footer{font-size:12px}#game-page{max-width:none;margin:0;padding-left:0!important;padding-right:0!important}.game-board-column{padding:0!important}.game-board-card{padding:4px!important}.back-home{display:inline-flex;margin:0 0 8px;padding:6px 8px;color:#4f46e5;text-decoration:none;font-size:13px;font-weight:700}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
@@ -237,9 +242,11 @@ button {
     <section class="feature-list" aria-label="Game features"><span>Multiple Difficulty Levels</span><span>Sliding &amp; Swap Modes</span><span>Custom Photo Puzzles</span></section>
     <footer class="site-footer"><strong>Mosaic Puzzle</strong><span>© <span id="copyright-year"></span> Mosaic Puzzle</span></footer>
   </main>
-  <div id="game-page" class="game-page max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8">
+  <div id="game-page" class="game-page settings-mode max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8">
     <!-- Header -->
+    <div id="game-header-slot" hidden></div>
     <header class="flex flex-wrap items-center justify-between gap-3 mb-5 sm:mb-7">
+      <a class="back-home" href="#home" data-page-link="home">← Home</a>
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-md shadow-indigo-500/25 text-white">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -270,15 +277,14 @@ button {
         </button>
       </div>
     </header>
-    <a class="back-home" href="#home" data-page-link="home">← Home</a>
-
     <!-- Main Layout Grid -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 items-start">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 items-start game-layout">
       <!-- Left Column: Puzzle Board Card -->
       <div class="lg:col-span-7 flex flex-col gap-4 game-board-column">
+        <div id="game-board-slot" hidden></div>
         <div class="bg-white rounded-3xl p-3 sm:p-5 shadow-xl shadow-slate-900/5 border border-slate-200/70 game-board-card">
           <!-- Stats Bar -->
-          <div class="flex items-center justify-between gap-2 mb-3.5 px-1">
+          <div class="flex items-center justify-between gap-2 mb-3.5 px-1 game-stats-row">
             <div class="flex items-center gap-2 sm:gap-3">
               <!-- Moves -->
               <div class="flex items-center gap-2 bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-1.5">
@@ -302,7 +308,7 @@ button {
           </div>
 
           <!-- Puzzle Board Container -->
-          <div class="relative rounded-2xl overflow-hidden shadow-inner ring-1 ring-slate-900/10">
+          <div class="relative rounded-2xl overflow-hidden shadow-inner ring-1 ring-slate-900/10 game-board-frame">
             <div id="puzzle-board" class="show-hints"></div>
 
             <!-- Reference Image Overlay -->
@@ -315,7 +321,7 @@ button {
           </div>
 
           <!-- Helper Toggles Row -->
-          <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 game-assist-controls">
             <div class="flex flex-wrap items-center gap-2">
               <!-- Show Reference -->
               <button id="btn-reference" type="button" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-xs font-semibold transition active:scale-95">
@@ -348,7 +354,7 @@ button {
       </div>
 
       <!-- Right Column: Controls & Image Gallery -->
-      <div class="lg:col-span-5 flex flex-col gap-4">
+      <div class="lg:col-span-5 flex flex-col gap-4 game-settings-column">
         <!-- Settings Card -->
         <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-xl shadow-slate-900/5 border border-slate-200/70 space-y-5">
           <!-- Game Mode Selector -->
@@ -402,8 +408,14 @@ button {
             <!-- Populated procedurally via Canvas -->
           </div>
         </div>
+        <button id="btn-start-game" type="button" class="w-full py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-sm transition active:scale-95">Start Game</button>
       </div>
     </div>
+  </div>
+
+  <div id="active-game-screen" hidden role="region" aria-label="Mosaic Puzzle gameplay">
+    <div id="active-topbar"></div>
+    <div id="active-board-host"></div>
   </div>
 
   <!-- Celebratory Win Modal -->
@@ -1929,7 +1941,33 @@ button {
   <script>
   const homePage = document.getElementById('home-page');
   const gamePage = document.getElementById('game-page');
+  const activeGameScreen = document.getElementById('active-game-screen');
+  const activeTopbar = document.getElementById('active-topbar');
+  const activeBoardHost = document.getElementById('active-board-host');
+  const gameHeader = document.querySelector('#game-page > header');
+  const gameHeaderSlot = document.getElementById('game-header-slot');
+  const gameBoardCard = document.querySelector('.game-board-card');
+  const gameBoardSlot = document.getElementById('game-board-slot');
+
+  function stopGameplay() {
+    if (gameHeader.parentElement === activeTopbar) gameHeaderSlot.after(gameHeader);
+    if (gameBoardCard.parentElement === activeBoardHost) gameBoardSlot.after(gameBoardCard);
+    activeGameScreen.hidden = true;
+    document.body.classList.remove('is-playing');
+  }
+
+  function startGameplay() {
+    activeTopbar.appendChild(gameHeader);
+    activeBoardHost.appendChild(gameBoardCard);
+    gamePage.hidden = true;
+    homePage.hidden = true;
+    activeGameScreen.hidden = false;
+    document.body.classList.add('is-playing');
+  }
+
+  document.getElementById('btn-start-game').addEventListener('click', startGameplay);
   function showPage() {
+    stopGameplay();
     const page = location.hash === '#game' ? 'game' : 'home';
     homePage.hidden = page !== 'home';
     gamePage.hidden = page !== 'game';
